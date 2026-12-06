@@ -44,7 +44,7 @@ All tools below run **100% locally in Chrome, Safari, Edge, and Firefox via nati
 
 - **[Sprunki Phase 3](https://sprunki.com/phase-3)** — S-Tier horror-phase milestone with dark Phrygian tension and multi-layered vocal stems.
 - **[Sprunki Phase 10 Original](https://sprunki.com/sprunki-phase-10-original)** — Highest-retention double-digit extreme phase (12+ min average play session).
-- **[Sprunki Phase 15](https://sprunki.com/sprunki-phase-15)** · **[Phase 20](https://sprunki.com/sprunki-phase-20)** · **[Phase 100](https://sprunki.com/sprunki-phase-100)** · **[Phase 1000](https://sprunki.com/sprunki-phase-1000)** — Escalating high-BPM extreme horror phases.
+- **[Sprunki Phase 15](https://sprunki.com/sprunki-phase-15)** · **[Phase 20](https://sprunki.com/sprunki-phase-20)** · **[Phase 100 Guide](https://sprunki.com/sprunki-phase-100-guide)** · **[Phase 1000](https://sprunki.com/sprunki-phase-1000)** — Escalating high-BPM extreme horror phases.
 - **[Sprunki Wenda Treatment](https://sprunki.com/sprunki-wenda-treatment)** & **[Simon's Realm](https://sprunki.com/sprunki-simon-s-realm)** — Character-focused horror expansions.
 - **[Sprunki Retake](https://sprunki.com/sprunki-retake)** & **[Sprunki Pyramixed](https://sprunki.com/sprunki-pyramixed)** — Remastered visuals, expanded cast slots, and rebalanced percussion.
 - **2026 Breakout Fan Search Hubs:** [Unpredictable Shifted Phase 3](https://sprunki.com/sprunki-unpredictable-shifted-phase-3) · [Scarlet Sun Phase 5](https://sprunki.com/sprunki-scarlet-sun-phase-5) · [Nightmare Catnap](https://sprunki.com/sprunki-nightmare-catnap) · [Tetra Shifted](https://sprunki.com/sprunki-tetra-shifted).
